@@ -4,3 +4,4 @@
 * Embedded jetty:  https://github.com/guillermo-varela/webapp-gradle-jetty-example
 * Contacts Spring Boot App: https://github.com/olliekrk/contacts-app
 * https://github.com/OleksandrKucherenko/tiro
+* Java Web Application :Gradle and Jetty and running it in a Docker container : https://github.com/brando91/GraJeDo
