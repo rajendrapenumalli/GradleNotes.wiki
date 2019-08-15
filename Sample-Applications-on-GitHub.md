@@ -3,3 +3,4 @@
 * https://github.com/fabriciogmc/javawebgradle
 * Embedded jetty:  https://github.com/guillermo-varela/webapp-gradle-jetty-example
 * Contacts Spring Boot App: https://github.com/olliekrk/contacts-app
+* https://github.com/OleksandrKucherenko/tiro
