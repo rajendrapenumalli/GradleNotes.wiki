@@ -34,3 +34,6 @@ ext['spring.version'] = '5.1.3.RELEASE'
 ext['flyway.version'] = '5.2.4'
 ```
 https://docs.gradle.org/current/dsl/org.gradle.api.plugins.ExtraPropertiesExtension.html
+
+### Git Hub Repos and Sample Repos
+* https://github.com/rajendrapenumalli/mastering-gradle
