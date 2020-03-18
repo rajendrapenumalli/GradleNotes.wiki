@@ -1,3 +1,16 @@
+#### Project
+* Project is one of the most important concept for Gradle.
+* In fact, a project is a representation of what needs to be built and leads to an artifact at the end of the build
+  * Projects are registered in the _**settings.gradle**_ file
+  * Most of the time, a projet has a _**build.gradle**_ file
+
+#### Task
+* A task is a representation of actions that need to be executed during the build process.
+* Tasks are two types:
+  * default 
+  * custom
+*  Tasks are defined in the project build script and can have dependencies with each other.
+
 ```
 Understanding the difference between  gradle plugins block
 
