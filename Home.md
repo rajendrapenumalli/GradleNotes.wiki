@@ -11,6 +11,15 @@
   * custom
 *  Tasks are defined in the project build script and can have dependencies with each other.
 
+#### Build Phases
+* Confiuration
+* Initialization
+* Execution
+#### Confiuration
+* Gradle has a feature called configuration on demand
+* Gives it the ability to configure only the relevant and necessary projects during the build process
+* This is very useful in large Multi-project builds because it could considerably decrease build time.
+
 ```
 Understanding the difference between  gradle plugins block
 
